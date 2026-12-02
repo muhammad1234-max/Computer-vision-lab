@@ -1,0 +1,24 @@
+OS: Windows 10 (10.0.19045)
+Architecture: AMD64
+Python: 3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]
+CPU: Intel(R) Core(TM) i7-4810MQ CPU @ 2.80GHz (4 cores, 8 logical processors)
+RAM: 7.88 GB
+GPU: NVIDIA Quadro K1100M (2 GB, Kepler - unsupported by PyTorch 2.10), Intel(R) HD Graphics 4600
+CUDA Available: False
+Inference Device: CPU
+Free Disk (C:): 8.71 GB
+Webcam: HP HD Webcam (OpenCV index 0, DSHOW, 640x480)
+
+Package Versions:
+  opencv-python: 4.13.0
+  numpy: 2.1.2
+  torch: 2.10.0+cpu
+  torchvision: 0.25.0+cpu
+  ultralytics: 8.4.225
+  mediapipe: 0.10.35
+  pandas: 2.2.3
+  matplotlib: 3.10.8
+  Pillow: 12.3.0
+  requests: 2.34.2
+  pycocotools: 2.0.11
+  pytest: 9.0.2

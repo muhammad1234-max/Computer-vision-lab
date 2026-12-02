@@ -1,0 +1,31 @@
+image_id,file_name,coco_url,width,height,num_annotations,categories,has_small,has_medium,has_large
+508917,000000508917.jpg,http://images.cocodataset.org/val2017/000000508917.jpg,640,370,18,bench;clock;handbag;person;train,True,True,True
+323496,000000323496.jpg,http://images.cocodataset.org/val2017/000000323496.jpg,500,398,16,bench;person;sports ball;tennis racket,True,True,True
+122962,000000122962.jpg,http://images.cocodataset.org/val2017/000000122962.jpg,640,424,31,cell phone;dining table;person;pizza,True,True,True
+402720,000000402720.jpg,http://images.cocodataset.org/val2017/000000402720.jpg,612,612,15,bottle;cell phone;fork;knife;person;pizza;wine glass,True,True,True
+326174,000000326174.jpg,http://images.cocodataset.org/val2017/000000326174.jpg,640,480,12,person;surfboard,True,True,False
+243034,000000243034.jpg,http://images.cocodataset.org/val2017/000000243034.jpg,427,640,11,clock;person,True,True,False
+178744,000000178744.jpg,http://images.cocodataset.org/val2017/000000178744.jpg,640,428,10,boat;person,True,False,True
+171757,000000171757.jpg,http://images.cocodataset.org/val2017/000000171757.jpg,640,480,9,bed;chair;couch;person;remote,True,True,True
+262587,000000262587.jpg,http://images.cocodataset.org/val2017/000000262587.jpg,640,480,2,person;surfboard,True,True,False
+496597,000000496597.jpg,http://images.cocodataset.org/val2017/000000496597.jpg,640,480,3,boat;person,True,False,False
+522393,000000522393.jpg,http://images.cocodataset.org/val2017/000000522393.jpg,640,640,4,boat;cell phone;person,True,True,False
+49060,000000049060.jpg,http://images.cocodataset.org/val2017/000000049060.jpg,640,411,7,person;train,True,True,True
+163640,000000163640.jpg,http://images.cocodataset.org/val2017/000000163640.jpg,640,457,6,backpack;bowl;donut;person,True,True,True
+194716,000000194716.jpg,http://images.cocodataset.org/val2017/000000194716.jpg,640,427,4,car;cell phone;person,True,True,True
+489014,000000489014.jpg,http://images.cocodataset.org/val2017/000000489014.jpg,640,480,3,boat;dog;person,True,True,True
+563470,000000563470.jpg,http://images.cocodataset.org/val2017/000000563470.jpg,640,427,4,baseball bat;chair;person,True,True,True
+500613,000000500613.jpg,http://images.cocodataset.org/val2017/000000500613.jpg,640,425,6,car;truck,True,True,True
+289222,000000289222.jpg,http://images.cocodataset.org/val2017/000000289222.jpg,640,480,5,bus;person;traffic light,False,True,True
+404479,000000404479.jpg,http://images.cocodataset.org/val2017/000000404479.jpg,640,427,3,airplane;car,True,False,True
+462756,000000462756.jpg,http://images.cocodataset.org/val2017/000000462756.jpg,640,426,3,car;motorcycle;truck,True,False,True
+164115,000000164115.jpg,http://images.cocodataset.org/val2017/000000164115.jpg,500,500,2,bicycle;surfboard,False,True,True
+143931,000000143931.jpg,http://images.cocodataset.org/val2017/000000143931.jpg,640,480,2,bus;person,False,True,True
+41633,000000041633.jpg,http://images.cocodataset.org/val2017/000000041633.jpg,640,429,3,car;truck,True,True,True
+267169,000000267169.jpg,http://images.cocodataset.org/val2017/000000267169.jpg,640,428,5,bottle;elephant;person,False,True,True
+430056,000000430056.jpg,http://images.cocodataset.org/val2017/000000430056.jpg,500,375,3,keyboard;sandwich,False,True,True
+232088,000000232088.jpg,http://images.cocodataset.org/val2017/000000232088.jpg,640,480,7,chair;couch;keyboard;laptop;mouse;remote;tv,True,True,True
+540928,000000540928.jpg,http://images.cocodataset.org/val2017/000000540928.jpg,640,455,2,cat;chair,False,False,True
+335658,000000335658.jpg,http://images.cocodataset.org/val2017/000000335658.jpg,640,480,2,keyboard;mouse,False,False,True
+453584,000000453584.jpg,http://images.cocodataset.org/val2017/000000453584.jpg,640,480,7,bench;chair,True,True,True
+435880,000000435880.jpg,http://images.cocodataset.org/val2017/000000435880.jpg,640,480,7,bottle;bowl;couch;cup;laptop;refrigerator,True,True,True

@@ -1,0 +1,5 @@
+Model,Artifact,File,Size (Bytes),Size (MiB)
+YOLOv3,Weights,yolov3.weights,248007048,236.52
+YOLOv3,Config,yolov3.cfg,8342,0.01
+SSD,Weights,ssd300_vgg16_coco-b556d3b4.pth,142594222,135.99
+RetinaNet,Weights,retinanet_resnet50_fpn_v2_coco-5905b1c5.pth,153130989,146.04

@@ -1,0 +1,1766 @@
+[
+  {
+    "image_id": 508917,
+    "file_name": "000000508917.jpg",
+    "detections": [
+      {
+        "category_id": 7,
+        "class_name": "train",
+        "confidence": 0.9976937770843506,
+        "bbox_xyxy": [
+          195.0,
+          129.0,
+          449.0,
+          262.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9946579933166504,
+        "bbox_xyxy": [
+          522.0,
+          189.0,
+          550.0,
+          273.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9878211617469788,
+        "bbox_xyxy": [
+          22.0,
+          180.0,
+          62.0,
+          262.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9633461236953735,
+        "bbox_xyxy": [
+          69.0,
+          191.0,
+          97.0,
+          255.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.7324346303939819,
+        "bbox_xyxy": [
+          119.0,
+          203.0,
+          143.0,
+          242.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.7195146083831787,
+        "bbox_xyxy": [
+          169.0,
+          198.0,
+          185.0,
+          236.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.6056151986122131,
+        "bbox_xyxy": [
+          159.0,
+          199.0,
+          177.0,
+          238.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.5847241282463074,
+        "bbox_xyxy": [
+          129.0,
+          204.0,
+          153.0,
+          242.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.5836967825889587,
+        "bbox_xyxy": [
+          142.0,
+          205.0,
+          164.0,
+          240.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 323496,
+    "file_name": "000000323496.jpg",
+    "detections": [
+      {
+        "category_id": 43,
+        "class_name": "tennis racket",
+        "confidence": 0.9920628666877747,
+        "bbox_xyxy": [
+          138.0,
+          70.0,
+          279.0,
+          148.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9900447726249695,
+        "bbox_xyxy": [
+          80.0,
+          2.0,
+          122.0,
+          108.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.989401638507843,
+        "bbox_xyxy": [
+          193.0,
+          2.0,
+          238.0,
+          106.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.985479474067688,
+        "bbox_xyxy": [
+          252.0,
+          47.0,
+          469.0,
+          339.0
+        ]
+      },
+      {
+        "category_id": 37,
+        "class_name": "sports ball",
+        "confidence": 0.9851862192153931,
+        "bbox_xyxy": [
+          21.0,
+          73.0,
+          43.0,
+          90.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9713006019592285,
+        "bbox_xyxy": [
+          223.0,
+          0.0,
+          270.0,
+          104.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9420708417892456,
+        "bbox_xyxy": [
+          144.0,
+          2.0,
+          177.0,
+          79.0
+        ]
+      },
+      {
+        "category_id": 43,
+        "class_name": "tennis racket",
+        "confidence": 0.9291277527809143,
+        "bbox_xyxy": [
+          70.0,
+          49.0,
+          95.0,
+          101.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9221261143684387,
+        "bbox_xyxy": [
+          337.0,
+          1.0,
+          370.0,
+          99.0
+        ]
+      },
+      {
+        "category_id": 43,
+        "class_name": "tennis racket",
+        "confidence": 0.8396865725517273,
+        "bbox_xyxy": [
+          188.0,
+          22.0,
+          204.0,
+          65.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 122962,
+    "file_name": "000000122962.jpg",
+    "detections": [
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9962831139564514,
+        "bbox_xyxy": [
+          436.0,
+          206.0,
+          539.0,
+          397.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.995572566986084,
+        "bbox_xyxy": [
+          147.0,
+          179.0,
+          232.0,
+          334.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9908751249313354,
+        "bbox_xyxy": [
+          498.0,
+          73.0,
+          601.0,
+          235.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9870715141296387,
+        "bbox_xyxy": [
+          39.0,
+          286.0,
+          198.0,
+          424.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9834296703338623,
+        "bbox_xyxy": [
+          110.0,
+          0.0,
+          198.0,
+          216.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9775036573410034,
+        "bbox_xyxy": [
+          306.0,
+          285.0,
+          413.0,
+          422.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.954299807548523,
+        "bbox_xyxy": [
+          208.0,
+          15.0,
+          257.0,
+          106.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9475892782211304,
+        "bbox_xyxy": [
+          246.0,
+          135.0,
+          315.0,
+          237.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9312057495117188,
+        "bbox_xyxy": [
+          379.0,
+          23.0,
+          418.0,
+          129.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9281637668609619,
+        "bbox_xyxy": [
+          36.0,
+          9.0,
+          137.0,
+          198.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9276415109634399,
+        "bbox_xyxy": [
+          418.0,
+          2.0,
+          478.0,
+          112.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9220980405807495,
+        "bbox_xyxy": [
+          297.0,
+          92.0,
+          363.0,
+          194.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9128144383430481,
+        "bbox_xyxy": [
+          420.0,
+          142.0,
+          496.0,
+          270.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.8388348817825317,
+        "bbox_xyxy": [
+          337.0,
+          98.0,
+          388.0,
+          153.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.831371545791626,
+        "bbox_xyxy": [
+          375.0,
+          224.0,
+          439.0,
+          380.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.7965450882911682,
+        "bbox_xyxy": [
+          329.0,
+          22.0,
+          390.0,
+          127.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.7606510519981384,
+        "bbox_xyxy": [
+          453.0,
+          55.0,
+          490.0,
+          119.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.755405068397522,
+        "bbox_xyxy": [
+          482.0,
+          94.0,
+          529.0,
+          179.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.7495116591453552,
+        "bbox_xyxy": [
+          307.0,
+          1.0,
+          360.0,
+          74.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.7368155121803284,
+        "bbox_xyxy": [
+          195.0,
+          69.0,
+          283.0,
+          239.0
+        ]
+      },
+      {
+        "category_id": 67,
+        "class_name": "dining table",
+        "confidence": 0.7180960178375244,
+        "bbox_xyxy": [
+          76.0,
+          98.0,
+          471.0,
+          424.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.6027368903160095,
+        "bbox_xyxy": [
+          573.0,
+          48.0,
+          638.0,
+          390.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.5795082449913025,
+        "bbox_xyxy": [
+          270.0,
+          5.0,
+          307.0,
+          108.0
+        ]
+      },
+      {
+        "category_id": 59,
+        "class_name": "pizza",
+        "confidence": 0.5621218085289001,
+        "bbox_xyxy": [
+          268.0,
+          336.0,
+          289.0,
+          373.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.4928063154220581,
+        "bbox_xyxy": [
+          546.0,
+          41.0,
+          597.0,
+          104.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.4769350290298462,
+        "bbox_xyxy": [
+          432.0,
+          98.0,
+          476.0,
+          148.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.42595547437667847,
+        "bbox_xyxy": [
+          244.0,
+          0.0,
+          287.0,
+          76.0
+        ]
+      },
+      {
+        "category_id": 59,
+        "class_name": "pizza",
+        "confidence": 0.2632431983947754,
+        "bbox_xyxy": [
+          254.0,
+          238.0,
+          297.0,
+          260.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 402720,
+    "file_name": "000000402720.jpg",
+    "detections": [
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9937298893928528,
+        "bbox_xyxy": [
+          247.0,
+          219.0,
+          422.0,
+          431.0
+        ]
+      },
+      {
+        "category_id": 46,
+        "class_name": "wine glass",
+        "confidence": 0.9926384091377258,
+        "bbox_xyxy": [
+          254.0,
+          425.0,
+          307.0,
+          534.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9904625415802002,
+        "bbox_xyxy": [
+          377.0,
+          240.0,
+          606.0,
+          541.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9820734858512878,
+        "bbox_xyxy": [
+          0.0,
+          255.0,
+          172.0,
+          534.0
+        ]
+      },
+      {
+        "category_id": 46,
+        "class_name": "wine glass",
+        "confidence": 0.9505075216293335,
+        "bbox_xyxy": [
+          206.0,
+          350.0,
+          242.0,
+          435.0
+        ]
+      },
+      {
+        "category_id": 44,
+        "class_name": "bottle",
+        "confidence": 0.9481769800186157,
+        "bbox_xyxy": [
+          333.0,
+          359.0,
+          374.0,
+          510.0
+        ]
+      },
+      {
+        "category_id": 46,
+        "class_name": "wine glass",
+        "confidence": 0.9182642102241516,
+        "bbox_xyxy": [
+          299.0,
+          430.0,
+          341.0,
+          532.0
+        ]
+      },
+      {
+        "category_id": 46,
+        "class_name": "wine glass",
+        "confidence": 0.8909376859664917,
+        "bbox_xyxy": [
+          405.0,
+          378.0,
+          449.0,
+          502.0
+        ]
+      },
+      {
+        "category_id": 44,
+        "class_name": "bottle",
+        "confidence": 0.8430769443511963,
+        "bbox_xyxy": [
+          206.0,
+          464.0,
+          249.0,
+          532.0
+        ]
+      },
+      {
+        "category_id": 77,
+        "class_name": "cell phone",
+        "confidence": 0.72004234790802,
+        "bbox_xyxy": [
+          377.0,
+          472.0,
+          413.0,
+          498.0
+        ]
+      },
+      {
+        "category_id": 46,
+        "class_name": "wine glass",
+        "confidence": 0.6357303857803345,
+        "bbox_xyxy": [
+          186.0,
+          338.0,
+          211.0,
+          406.0
+        ]
+      },
+      {
+        "category_id": 46,
+        "class_name": "wine glass",
+        "confidence": 0.5875356197357178,
+        "bbox_xyxy": [
+          582.0,
+          278.0,
+          605.0,
+          324.0
+        ]
+      },
+      {
+        "category_id": 44,
+        "class_name": "bottle",
+        "confidence": 0.583896279335022,
+        "bbox_xyxy": [
+          562.0,
+          281.0,
+          583.0,
+          326.0
+        ]
+      },
+      {
+        "category_id": 59,
+        "class_name": "pizza",
+        "confidence": 0.2770908772945404,
+        "bbox_xyxy": [
+          161.0,
+          429.0,
+          232.0,
+          485.0
+        ]
+      },
+      {
+        "category_id": 67,
+        "class_name": "dining table",
+        "confidence": 0.2743619680404663,
+        "bbox_xyxy": [
+          105.0,
+          391.0,
+          497.0,
+          538.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 326174,
+    "file_name": "000000326174.jpg",
+    "detections": [
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9974462389945984,
+        "bbox_xyxy": [
+          374.0,
+          222.0,
+          436.0,
+          400.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9885352253913879,
+        "bbox_xyxy": [
+          205.0,
+          287.0,
+          241.0,
+          394.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9883875250816345,
+        "bbox_xyxy": [
+          508.0,
+          241.0,
+          588.0,
+          405.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9808031916618347,
+        "bbox_xyxy": [
+          87.0,
+          219.0,
+          145.0,
+          396.0
+        ]
+      },
+      {
+        "category_id": 42,
+        "class_name": "surfboard",
+        "confidence": 0.9716377258300781,
+        "bbox_xyxy": [
+          200.0,
+          348.0,
+          351.0,
+          407.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9516438245773315,
+        "bbox_xyxy": [
+          285.0,
+          250.0,
+          342.0,
+          400.0
+        ]
+      },
+      {
+        "category_id": 42,
+        "class_name": "surfboard",
+        "confidence": 0.9409005045890808,
+        "bbox_xyxy": [
+          113.0,
+          235.0,
+          266.0,
+          327.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9088943600654602,
+        "bbox_xyxy": [
+          135.0,
+          218.0,
+          222.0,
+          397.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.8911192417144775,
+        "bbox_xyxy": [
+          277.0,
+          224.0,
+          319.0,
+          353.0
+        ]
+      },
+      {
+        "category_id": 42,
+        "class_name": "surfboard",
+        "confidence": 0.3848738670349121,
+        "bbox_xyxy": [
+          507.0,
+          288.0,
+          605.0,
+          328.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 243034,
+    "file_name": "000000243034.jpg",
+    "detections": [
+      {
+        "category_id": 85,
+        "class_name": "clock",
+        "confidence": 0.9992737770080566,
+        "bbox_xyxy": [
+          194.0,
+          248.0,
+          229.0,
+          277.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.706813395023346,
+        "bbox_xyxy": [
+          292.0,
+          545.0,
+          311.0,
+          576.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.4719165563583374,
+        "bbox_xyxy": [
+          119.0,
+          544.0,
+          140.0,
+          577.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.2664489150047302,
+        "bbox_xyxy": [
+          276.0,
+          542.0,
+          289.0,
+          570.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 178744,
+    "file_name": "000000178744.jpg",
+    "detections": [
+      {
+        "category_id": 9,
+        "class_name": "boat",
+        "confidence": 0.8412066698074341,
+        "bbox_xyxy": [
+          165.0,
+          171.0,
+          388.0,
+          281.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.7845714688301086,
+        "bbox_xyxy": [
+          209.0,
+          225.0,
+          221.0,
+          242.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.5662530064582825,
+        "bbox_xyxy": [
+          186.0,
+          220.0,
+          196.0,
+          234.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.4589633047580719,
+        "bbox_xyxy": [
+          257.0,
+          228.0,
+          267.0,
+          242.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.4125572741031647,
+        "bbox_xyxy": [
+          234.0,
+          234.0,
+          244.0,
+          246.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.30170324444770813,
+        "bbox_xyxy": [
+          250.0,
+          230.0,
+          260.0,
+          242.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 171757,
+    "file_name": "000000171757.jpg",
+    "detections": [
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9984496831893921,
+        "bbox_xyxy": [
+          45.0,
+          115.0,
+          309.0,
+          466.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.99813312292099,
+        "bbox_xyxy": [
+          399.0,
+          153.0,
+          534.0,
+          474.0
+        ]
+      },
+      {
+        "category_id": 62,
+        "class_name": "chair",
+        "confidence": 0.71417635679245,
+        "bbox_xyxy": [
+          282.0,
+          309.0,
+          369.0,
+          453.0
+        ]
+      },
+      {
+        "category_id": 63,
+        "class_name": "couch",
+        "confidence": 0.5104577541351318,
+        "bbox_xyxy": [
+          523.0,
+          355.0,
+          631.0,
+          478.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 262587,
+    "file_name": "000000262587.jpg",
+    "detections": [
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9978207945823669,
+        "bbox_xyxy": [
+          328.0,
+          154.0,
+          402.0,
+          228.0
+        ]
+      },
+      {
+        "category_id": 42,
+        "class_name": "surfboard",
+        "confidence": 0.8447149991989136,
+        "bbox_xyxy": [
+          337.0,
+          205.0,
+          424.0,
+          249.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 496597,
+    "file_name": "000000496597.jpg",
+    "detections": [
+      {
+        "category_id": 9,
+        "class_name": "boat",
+        "confidence": 0.9566584825515747,
+        "bbox_xyxy": [
+          365.0,
+          292.0,
+          433.0,
+          311.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.5649668574333191,
+        "bbox_xyxy": [
+          412.0,
+          293.0,
+          422.0,
+          306.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 522393,
+    "file_name": "000000522393.jpg",
+    "detections": [
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9536481499671936,
+        "bbox_xyxy": [
+          308.0,
+          503.0,
+          349.0,
+          538.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9521167874336243,
+        "bbox_xyxy": [
+          379.0,
+          447.0,
+          421.0,
+          525.0
+        ]
+      },
+      {
+        "category_id": 9,
+        "class_name": "boat",
+        "confidence": 0.8426077365875244,
+        "bbox_xyxy": [
+          268.0,
+          522.0,
+          464.0,
+          588.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 49060,
+    "file_name": "000000049060.jpg",
+    "detections": [
+      {
+        "category_id": 7,
+        "class_name": "train",
+        "confidence": 0.9999003410339355,
+        "bbox_xyxy": [
+          55.0,
+          94.0,
+          607.0,
+          388.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9249191284179688,
+        "bbox_xyxy": [
+          487.0,
+          186.0,
+          513.0,
+          279.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9243950247764587,
+        "bbox_xyxy": [
+          511.0,
+          194.0,
+          535.0,
+          275.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.3453335762023926,
+        "bbox_xyxy": [
+          468.0,
+          182.0,
+          492.0,
+          281.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 163640,
+    "file_name": "000000163640.jpg",
+    "detections": [
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9994578957557678,
+        "bbox_xyxy": [
+          89.0,
+          131.0,
+          281.0,
+          457.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9918208122253418,
+        "bbox_xyxy": [
+          293.0,
+          154.0,
+          381.0,
+          316.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9896749258041382,
+        "bbox_xyxy": [
+          439.0,
+          132.0,
+          597.0,
+          455.0
+        ]
+      },
+      {
+        "category_id": 51,
+        "class_name": "bowl",
+        "confidence": 0.8236173391342163,
+        "bbox_xyxy": [
+          252.0,
+          276.0,
+          364.0,
+          318.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 194716,
+    "file_name": "000000194716.jpg",
+    "detections": [
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9841985106468201,
+        "bbox_xyxy": [
+          333.0,
+          114.0,
+          523.0,
+          425.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9410741329193115,
+        "bbox_xyxy": [
+          145.0,
+          52.0,
+          484.0,
+          412.0
+        ]
+      },
+      {
+        "category_id": 77,
+        "class_name": "cell phone",
+        "confidence": 0.4090833067893982,
+        "bbox_xyxy": [
+          377.0,
+          216.0,
+          430.0,
+          234.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 489014,
+    "file_name": "000000489014.jpg",
+    "detections": [
+      {
+        "category_id": 9,
+        "class_name": "boat",
+        "confidence": 0.9895582795143127,
+        "bbox_xyxy": [
+          54.0,
+          0.0,
+          562.0,
+          402.0
+        ]
+      },
+      {
+        "category_id": 18,
+        "class_name": "dog",
+        "confidence": 0.9583956599235535,
+        "bbox_xyxy": [
+          315.0,
+          230.0,
+          399.0,
+          272.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 563470,
+    "file_name": "000000563470.jpg",
+    "detections": [
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.9993243217468262,
+        "bbox_xyxy": [
+          94.0,
+          94.0,
+          220.0,
+          331.0
+        ]
+      },
+      {
+        "category_id": 62,
+        "class_name": "chair",
+        "confidence": 0.9343044757843018,
+        "bbox_xyxy": [
+          0.0,
+          12.0,
+          58.0,
+          106.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 500613,
+    "file_name": "000000500613.jpg",
+    "detections": [
+      {
+        "category_id": 8,
+        "class_name": "truck",
+        "confidence": 0.9468615055084229,
+        "bbox_xyxy": [
+          152.0,
+          89.0,
+          523.0,
+          362.0
+        ]
+      },
+      {
+        "category_id": 3,
+        "class_name": "car",
+        "confidence": 0.6688511967658997,
+        "bbox_xyxy": [
+          576.0,
+          206.0,
+          640.0,
+          288.0
+        ]
+      },
+      {
+        "category_id": 8,
+        "class_name": "truck",
+        "confidence": 0.5295432806015015,
+        "bbox_xyxy": [
+          32.0,
+          215.0,
+          62.0,
+          248.0
+        ]
+      },
+      {
+        "category_id": 8,
+        "class_name": "truck",
+        "confidence": 0.4303046464920044,
+        "bbox_xyxy": [
+          509.0,
+          214.0,
+          560.0,
+          246.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 289222,
+    "file_name": "000000289222.jpg",
+    "detections": [
+      {
+        "category_id": 10,
+        "class_name": "traffic light",
+        "confidence": 0.9963620901107788,
+        "bbox_xyxy": [
+          405.0,
+          90.0,
+          564.0,
+          397.0
+        ]
+      },
+      {
+        "category_id": 10,
+        "class_name": "traffic light",
+        "confidence": 0.48111850023269653,
+        "bbox_xyxy": [
+          145.0,
+          211.0,
+          387.0,
+          403.0
+        ]
+      },
+      {
+        "category_id": 10,
+        "class_name": "traffic light",
+        "confidence": 0.3388020396232605,
+        "bbox_xyxy": [
+          265.0,
+          197.0,
+          366.0,
+          294.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 404479,
+    "file_name": "000000404479.jpg",
+    "detections": [
+      {
+        "category_id": 5,
+        "class_name": "airplane",
+        "confidence": 0.9974903464317322,
+        "bbox_xyxy": [
+          193.0,
+          238.0,
+          637.0,
+          361.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 462756,
+    "file_name": "000000462756.jpg",
+    "detections": [
+      {
+        "category_id": 4,
+        "class_name": "motorcycle",
+        "confidence": 0.9986865520477295,
+        "bbox_xyxy": [
+          236.0,
+          125.0,
+          512.0,
+          365.0
+        ]
+      },
+      {
+        "category_id": 8,
+        "class_name": "truck",
+        "confidence": 0.9935591816902161,
+        "bbox_xyxy": [
+          60.0,
+          140.0,
+          271.0,
+          240.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.2830525040626526,
+        "bbox_xyxy": [
+          551.0,
+          204.0,
+          573.0,
+          235.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 164115,
+    "file_name": "000000164115.jpg",
+    "detections": [
+      {
+        "category_id": 42,
+        "class_name": "surfboard",
+        "confidence": 0.8621746301651001,
+        "bbox_xyxy": [
+          102.0,
+          191.0,
+          339.0,
+          417.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 143931,
+    "file_name": "000000143931.jpg",
+    "detections": [
+      {
+        "category_id": 6,
+        "class_name": "bus",
+        "confidence": 0.9876394271850586,
+        "bbox_xyxy": [
+          0.0,
+          19.0,
+          633.0,
+          470.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 41633,
+    "file_name": "000000041633.jpg",
+    "detections": [
+      {
+        "category_id": 8,
+        "class_name": "truck",
+        "confidence": 0.9724670648574829,
+        "bbox_xyxy": [
+          43.0,
+          171.0,
+          569.0,
+          411.0
+        ]
+      },
+      {
+        "category_id": 3,
+        "class_name": "car",
+        "confidence": 0.49039381742477417,
+        "bbox_xyxy": [
+          566.0,
+          329.0,
+          630.0,
+          369.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 267169,
+    "file_name": "000000267169.jpg",
+    "detections": [
+      {
+        "category_id": 22,
+        "class_name": "elephant",
+        "confidence": 0.7656517028808594,
+        "bbox_xyxy": [
+          70.0,
+          67.0,
+          570.0,
+          428.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.6365071535110474,
+        "bbox_xyxy": [
+          233.0,
+          4.0,
+          365.0,
+          175.0
+        ]
+      },
+      {
+        "category_id": 44,
+        "class_name": "bottle",
+        "confidence": 0.5351229906082153,
+        "bbox_xyxy": [
+          430.0,
+          87.0,
+          569.0,
+          228.0
+        ]
+      },
+      {
+        "category_id": 1,
+        "class_name": "person",
+        "confidence": 0.3442062437534332,
+        "bbox_xyxy": [
+          463.0,
+          154.0,
+          638.0,
+          337.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 430056,
+    "file_name": "000000430056.jpg",
+    "detections": [
+      {
+        "category_id": 54,
+        "class_name": "sandwich",
+        "confidence": 0.9818046689033508,
+        "bbox_xyxy": [
+          41.0,
+          118.0,
+          241.0,
+          258.0
+        ]
+      },
+      {
+        "category_id": 54,
+        "class_name": "sandwich",
+        "confidence": 0.9801730513572693,
+        "bbox_xyxy": [
+          206.0,
+          119.0,
+          388.0,
+          276.0
+        ]
+      },
+      {
+        "category_id": 72,
+        "class_name": "tv",
+        "confidence": 0.5058534145355225,
+        "bbox_xyxy": [
+          72.0,
+          4.0,
+          482.0,
+          76.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 232088,
+    "file_name": "000000232088.jpg",
+    "detections": [
+      {
+        "category_id": 72,
+        "class_name": "tv",
+        "confidence": 0.6961460113525391,
+        "bbox_xyxy": [
+          56.0,
+          152.0,
+          201.0,
+          258.0
+        ]
+      },
+      {
+        "category_id": 63,
+        "class_name": "couch",
+        "confidence": 0.27889585494995117,
+        "bbox_xyxy": [
+          253.0,
+          269.0,
+          496.0,
+          373.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 540928,
+    "file_name": "000000540928.jpg",
+    "detections": [
+      {
+        "category_id": 17,
+        "class_name": "cat",
+        "confidence": 0.9683034420013428,
+        "bbox_xyxy": [
+          263.0,
+          1.0,
+          586.0,
+          307.0
+        ]
+      },
+      {
+        "category_id": 67,
+        "class_name": "dining table",
+        "confidence": 0.32259678840637207,
+        "bbox_xyxy": [
+          37.0,
+          20.0,
+          608.0,
+          417.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 335658,
+    "file_name": "000000335658.jpg",
+    "detections": [
+      {
+        "category_id": 74,
+        "class_name": "mouse",
+        "confidence": 0.9978842735290527,
+        "bbox_xyxy": [
+          380.0,
+          261.0,
+          481.0,
+          420.0
+        ]
+      },
+      {
+        "category_id": 76,
+        "class_name": "keyboard",
+        "confidence": 0.9263231158256531,
+        "bbox_xyxy": [
+          0.0,
+          90.0,
+          339.0,
+          267.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 453584,
+    "file_name": "000000453584.jpg",
+    "detections": [
+      {
+        "category_id": 15,
+        "class_name": "bench",
+        "confidence": 0.9506484866142273,
+        "bbox_xyxy": [
+          253.0,
+          173.0,
+          520.0,
+          355.0
+        ]
+      },
+      {
+        "category_id": 62,
+        "class_name": "chair",
+        "confidence": 0.8747099041938782,
+        "bbox_xyxy": [
+          221.0,
+          154.0,
+          299.0,
+          264.0
+        ]
+      },
+      {
+        "category_id": 62,
+        "class_name": "chair",
+        "confidence": 0.6474505066871643,
+        "bbox_xyxy": [
+          98.0,
+          145.0,
+          185.0,
+          269.0
+        ]
+      },
+      {
+        "category_id": 62,
+        "class_name": "chair",
+        "confidence": 0.3566911518573761,
+        "bbox_xyxy": [
+          391.0,
+          161.0,
+          436.0,
+          182.0
+        ]
+      },
+      {
+        "category_id": 62,
+        "class_name": "chair",
+        "confidence": 0.3119158446788788,
+        "bbox_xyxy": [
+          432.0,
+          164.0,
+          472.0,
+          177.0
+        ]
+      }
+    ]
+  },
+  {
+    "image_id": 435880,
+    "file_name": "000000435880.jpg",
+    "detections": [
+      {
+        "category_id": 82,
+        "class_name": "refrigerator",
+        "confidence": 0.9987958073616028,
+        "bbox_xyxy": [
+          376.0,
+          144.0,
+          562.0,
+          464.0
+        ]
+      },
+      {
+        "category_id": 51,
+        "class_name": "bowl",
+        "confidence": 0.8038361072540283,
+        "bbox_xyxy": [
+          584.0,
+          232.0,
+          608.0,
+          244.0
+        ]
+      },
+      {
+        "category_id": 44,
+        "class_name": "bottle",
+        "confidence": 0.25262176990509033,
+        "bbox_xyxy": [
+          461.0,
+          89.0,
+          477.0,
+          138.0
+        ]
+      }
+    ]
+  }
+]

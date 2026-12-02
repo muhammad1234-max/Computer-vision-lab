@@ -1,0 +1,4 @@
+Use Case,Best Model,Measured Evidence,Reason
+Real-time detection (CPU),YOLOv3,"End-to-End FPS=1.34, Inference FPS=1.36, Mean Inference=735.7 ms",Achieved the highest throughput and lowest per-frame latency on CPU.
+Small-object recognition,RetinaNet,"AP Small=0.4144, AP50=0.6776, mAP50-95=0.483",Achieved the highest COCO AP on small objects (<32x32 px) on the common subset.
+Resource-limited systems (CPU-only),YOLOv3 (speed) / SSD (storage),"Fastest CPU: YOLOv3 (1.34 FPS, 236.52 MiB); Smallest weights: SSD (135.99 MiB, 1.13 FPS)",Balances CPU execution speed and disk/memory footprint.
